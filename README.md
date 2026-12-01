@@ -9,7 +9,7 @@ During my undergraduate studies, I conducted research in <b>soft robotics</b>, d
 </p>
 
 <p>
-I am currently pursuing a thesis-based master's degree and continuing to explore research in <b>robotics, mechatronics, and bio-inspired systems</b>.
+I am currently pursuing a thesis-based master's degree and conducting research in the <b>Neurorobotics Lab</b> and the <b>BIRTH Lab</b> at Arizona State University. My current research focuses on rehabilitation robotics, soft pneumatic actuation, biomechanical characterization, and bio-inspired robotic systems.
 </p>
 
 <p align="center">
@@ -25,7 +25,62 @@ I am currently pursuing a thesis-based master's degree and continuing to explore
   <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-09B6A2?logo=codeium&logoColor=fff&style=for-the-badge" alt="Codeium Badge" />
   <img alt="Simulink" src="https://img.shields.io/badge/Simulink-77E8B9?logo=stimulus&logoColor=000&style=for-the-badge" />
 </p>
-<h3>Engineering Projects & Research</h3>
+
+
+<h3>Current Graduate Research</h3>
+
+<table>
+  <thead align="center">
+    <td><b>Project Name</b></td>
+    <td><b>Description</b></td>
+    <td><b>Project Files</b></td>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <b>Portable Pneumatic System for Gait Entrainment</b>
+        <br><i>Neurorobotics Lab, ASU</i>
+      </td>
+      <td align="center">
+        <b>Designing a portable, backpack-mounted system for a soft wearable robotic actuator, integrating pneumatic and electronic components through CAD modeling, sheet-metal design, and mechanical packaging.</b>
+      </td>
+      <td align="center"><i>In Progress</i></td>
+    </tr>
+    <tr>
+      <td align="center">
+        <b>GI Tract Phantom for Robotic Endoscopy</b>
+        <br><i>BIRTH Lab, ASU</i>
+      </td>
+      <td align="center">
+        <b>Designing anatomically representative stomach and colon phantoms using 3D modeling, mold design, and silicone fabrication to support experimental testing of a soft robotic endoscopy system.</b>
+      </td>
+      <td align="center"><i>In Progress</i></td>
+    </tr>
+    <tr>
+      <td align="center">
+        <b>Ankle Joint Biomechanical Characterization</b>
+        <br><i>Neurorobotics Lab, ASU</i>
+      </td>
+      <td align="center">
+        <b>Investigating ankle joint mechanics through mathematical modeling, biomechanical characterization, and experimental methodologies to support rehabilitation robotics research.</b>
+      </td>
+      <td align="center"><i>In Progress</i></td>
+    </tr>
+    <tr>
+      <td align="center">
+        <b>Parkinson's Disease Gait Study</b>
+        <br><i>Neurorobotics Lab, ASU</i>
+      </td>
+      <td align="center">
+        <b>Supporting experimental data collection and human-subject research to investigate gait characteristics and rehabilitation strategies for individuals with Parkinson's disease.</b>
+      </td>
+      <td align="center"><i>In Progress</i></td>
+    </tr>
+  </tbody>
+</table>
+
+
+<h3>Previous Engineering Projects & Research</h3>
 <table>
   <thead align="center">
       <td><b>Project Name</b></td>
