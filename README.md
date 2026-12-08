@@ -24,6 +24,9 @@ I am currently pursuing a thesis-based master's degree and conducting research i
   <img alt="LTSpice" src="https://img.shields.io/badge/LTspice-900028?logo=ltspice&logoColor=fff&style=for-the-badge" />
   <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-09B6A2?logo=codeium&logoColor=fff&style=for-the-badge" alt="Codeium Badge" />
   <img alt="Simulink" src="https://img.shields.io/badge/Simulink-77E8B9?logo=stimulus&logoColor=000&style=for-the-badge" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=for-the-badge" />
+  <img alt="MuJoCo" src="https://img.shields.io/badge/MuJoCo-333333?style=for-the-badge" />
+
 </p>
 
 
