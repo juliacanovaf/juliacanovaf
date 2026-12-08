@@ -16,7 +16,7 @@ I am currently pursuing a thesis-based master's degree and conducting research i
   <img src="https://engineering.asu.edu/wp-content/uploads/sites/36/2017/03/Updated-Fulton-Logo-2017.jpg" width="320"/>
 </p>
 
-<h3>CAD and Software I use!</h3>
+<h3>Engineering Software and Programming Tools</h3>
 <p>
   <img alt="SiemensNX" src="https://img.shields.io/badge/Siemens NX-099?logo=siemens&logoColor=fff&style=for-the-badge" />
   <img alt="Autodesk Fusion 360" src="https://img.shields.io/badge/Autodesk Fusion 360-000?logo=autodesk&logoColor=fff&style=for-the-badge" /> 
