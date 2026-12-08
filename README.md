@@ -80,6 +80,46 @@ I am currently pursuing a thesis-based master's degree and conducting research i
 </table>
 
 
+<h3>Graduate Robotics Projects</h3>
+
+<table>
+  <thead align="center">
+    <td><b>Project Name</b></td>
+    <td><b>Description</b></td>
+    <td><b>Project Files</b></td>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <b>Bio-Inspired Bipedal Locomotion - Modified SLIP Model</b>
+        <br><i>Bio-Inspired Robotics, ASU</i>
+        <br><i>Fall 2026</i>
+      </td>
+      <td align="center">
+        <b>Collaborated in a four-person team to model and optimize compliant bipedal locomotion using Python and MuJoCo, investigating leg stiffness and touchdown angle to achieve simulated peak ground reaction force reductions of 18% during walking and 63.8% during running.</b>
+      </td>
+      <td align="center">
+        <a href="https://drive.google.com/file/d/1irlcZYyHJkbrqEWA3e959yRyxZP6a0JO/view?usp=sharing" target="_blank">Final Report</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <b>Multi-Robot Target Discovery and Circular Formation</b>
+        <br><i>Multi-Robot Systems, ASU</i>
+        <br><i>Fall 2026</i>
+      </td>
+      <td align="center">
+        <b>Independently developed and simulated a multi-robot coordination framework in MATLAB, integrating stochastic target discovery, radial control, and graph-based angular consensus. Established five theoretical properties of discovery and convergence and evaluated system performance through 2,000 simulation trials.</b>
+      </td>
+      <td align="center">
+        <a href="https://drive.google.com/file/d/1Wm9J0JzOtkcIxwJNOm8NwV-sU5FvxgLJ/view?usp=sharing" target="_blank">Final Report</a> |
+        <a href="https://drive.google.com/file/d/1tUcw2K-VkX70Ffzvt8YbWeZ-TU_iNzEm/view?usp=sharing" target="_blank">Simulation Video</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
 <h3>Previous Engineering Projects & Research</h3>
 <table>
   <thead align="center">
